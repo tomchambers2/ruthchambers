@@ -1,0 +1,21 @@
+<!--
+<h1 id='logo'>
+  <%= link_to Refinery::Core.site_name, refinery.root_path %>
+</h1>
+-->
+
+<div class="big-picture"></div>
+<div class="row">
+    <div class="col-6 shift-3">
+        <h1>Ruth Chambers - celebrant</h1>                    
+    </div>
+</div>
+
+<div class="row">
+	<div class="col-6 shift-3">
+		<%= menu_items = Refinery::Pages::MenuPresenter.new(refinery_menu_pages, self).to_html %>
+
+		<% menu = NavMenu.new(refinery_menu_pages, self) %>
+		<%= menu.to_html %>
+	</div>
+</div>
