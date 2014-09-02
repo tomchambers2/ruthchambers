@@ -1,0 +1,135 @@
+$icon-font-path: "/bower_components/bootstrap-sass-official/vendor/assets/fonts/bootstrap/";
+
+.banner {
+    height: 140px;
+    background-color: #4E3571;
+    line-height: 140px;
+    font-size: 80px;
+    color: #fff;
+    text-align: center;
+    font-family: Merriweather;
+    background: linear-gradient(to bottom, #4E3571, #37254F 70%, #241833);
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    background: url(crystal-bg.png);
+}
+@font-face {
+    font-family: Candela;
+    src: url(CandelaBook.otf);
+}
+@font-face {
+    font-family: Enriqueta;
+    src: url(Enriqueta-Regular.otf);
+}
+@import url(http://fonts.googleapis.com/css?family=Raleway);
+@import url(http://fonts.googleapis.com/css?family=Open+Sans);
+@import url(http://fonts.googleapis.com/css?family=Merriweather);
+
+.row.content {
+    margin-top: 0;
+}
+.big-picture {
+    background-image: url(bg.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 275px;
+    border-bottom: 7px solid #655280;
+}
+h1 {
+    text-align: center;
+    color: #fff;
+    padding: 10px 30px;
+    font-family: Helvetica;
+    font-size: 2.5em;
+    font-family: 'Merriweather', sans-serif;
+
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    background: #655280;
+    border-radius: 4px;
+    margin-top: -1em;
+    margin-bottom: 0;
+}
+h2 {
+    margin-bottom: 30px;
+    margin-top: 40px;
+    font-size: 1.1em;
+    background: #655280;
+    color: #fff;
+    padding: 3px 12px;
+    display: inline-block;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.body {
+    padding: 30px;
+    padding-top: 0px;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    background: #fff;
+
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+    border-radius: 4px;
+}
+nav {
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+    height: 40px;
+    line-height: 40px;
+    ul {
+        padding-left: 0;
+    }
+    a {
+    	text-decoration: none;
+    }
+    li {
+        background: #fff;
+
+        color: #706480;
+        float: left;
+        width: 24%;
+        list-style-type: none;
+        margin: 0;
+        text-align: center;
+        font-size: 1.25em;
+        color: #fff;
+        box-sizing: border-box;
+        margin-right: 1%;
+        color: #655280;
+        border-radius: 4px;
+        font-weight: bold;
+        border: 2px solid #655280;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    nav {
+        li {
+
+        }
+    }
+}
+
+section.pull-quote {
+    float: right;
+    font-size: 30px;
+    color: #B6E2B5;
+    max-width: 50%;
+    font-family: 'Merriweather', sans-serif;
+    padding-left: 50px;
+    padding-top: 50px;
+    padding: 120px 0 50px 50px;
+    text-align: justify;
+    p {
+    	margin: 0;
+    	padding: 0;
+    }
+}
