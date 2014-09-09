@@ -32,7 +32,7 @@ body {
     margin-top: 0;
 }
 .big-picture {
-    background-image: url(bg.jpg);
+    background-image: url(whiteflowers.jpg);
     background-size: cover;
     background-position: center;
     width: 100%;
@@ -52,8 +52,11 @@ h1 {
     box-sizing: border-box;
     background: #655280;
     border-radius: 4px;
-    margin-top: -1em;
+    margin-top: -1.5em;
     margin-bottom: 0;
+}
+h1 small {
+    font-size: 0.4em;
 }
 h2 {
     margin-bottom: 30px;
@@ -89,9 +92,10 @@ nav {
     }
     a {
     	text-decoration: none;
+        color: #fff;
     }
     li {
-        background: #fff;
+        background: #655280;
 
         color: #706480;
         float: left;
@@ -106,15 +110,9 @@ nav {
         color: #655280;
         border-radius: 4px;
         font-weight: bold;
-        border: 2px solid #655280;
     }
-}
-
-@media only screen and (max-width: 991px) {
-    nav {
-        li {
-
-        }
+    li:hover {
+        background: #988EA6;
     }
 }
 
@@ -129,7 +127,28 @@ section.pull-quote {
     padding: 120px 0 50px 50px;
     text-align: justify;
     p {
-    	margin: 0;
-    	padding: 0;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+
+@media only screen and (max-width: 991px) {
+    h1 {
+        border-radius:0px;
+    }
+    section.pull-quote {
+        float: none;
+        padding: 20px 0px;
+        max-width: 100%;
+    }
+    .body {
+        border-radius: 0px;
+    }
+    nav {
+        margin: 2%;
+        li {
+
+        }
     }
 }
