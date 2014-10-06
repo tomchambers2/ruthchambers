@@ -49,7 +49,7 @@ h1 {
     margin-left: auto;
     margin-right: auto;
     box-sizing: border-box;
-    background: #655280;
+    background: rgba(101,82,128,0.8);
     border-radius: 16px;
     margin-top: -6em;
     margin-bottom: 0;
@@ -69,6 +69,14 @@ h2 {
     border-radius: 16px;
 }
 
+.foic {
+    background-image: url(foic_logo_2.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 200px;
+    margin: 20px;
+}
+
 .body {
     padding: 30px;
     padding-top: 0px;
@@ -82,10 +90,9 @@ h2 {
 }
 nav {
     margin-top: 10px;
-    margin-bottom: 40px;
 
-    height: 40px;
     line-height: 40px;
+    text-align: center;
     ul {
         padding-left: 0;
     }
@@ -97,8 +104,7 @@ nav {
         background: #655280;
 
         color: #706480;
-        float: left;
-        width: 24%;
+        display: inline-block;
         list-style-type: none;
         margin: 0;
         text-align: center;
@@ -106,9 +112,11 @@ nav {
         color: #fff;
         box-sizing: border-box;
         margin-right: 1%;
+        margin-bottom: 1em;
         color: #655280;
         border-radius: 16px;
         font-weight: bold;
+        padding: 0 13px;
     }
     li:hover {
         background: #988EA6;
@@ -117,7 +125,7 @@ nav {
 
 section.pull-quote {
     float: right;
-    font-size: 30px;
+    font-size: 22px;
     color: #B6E2B5;
     max-width: 50%;
     font-family: 'Merriweather', sans-serif;
