@@ -73,7 +73,15 @@ h2 {
     background-image: url(foic_logo_2.png);
     background-size: contain;
     background-repeat: no-repeat;
-    height: 200px;
+    height: 300px;
+    margin: 20px;
+}
+
+.ruth {
+    background-image: url(ruth.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 300px;
     margin: 20px;
 }
 
@@ -133,10 +141,6 @@ section.pull-quote {
     padding-top: 50px;
     padding: 120px 0 50px 50px;
     text-align: right;
-    p {
-        margin: 0;
-        padding: 0;
-    }
 }
 
 
